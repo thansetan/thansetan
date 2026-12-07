@@ -1,11 +1,11 @@
 <!--START_SECTION:thansetan-waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C655%20hrs%2054%20mins-blue)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C792%20hrs%2059%20mins-blue)
 
 **🐱 My GitHub Data** 
 
-> 📦 154.1 kB Used in GitHub's Storage 
+> 📦 158.6 kB Used in GitHub's Storage 
  > 
-> 🏆 1,277 Contributions in the Year 2026
+> 🏆 1,546 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -15,40 +15,40 @@
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                114 commits         █████░░░░░░░░░░░░░░░░░░░░   19.49 % 
-🌆 Daytime                263 commits         ███████████░░░░░░░░░░░░░░   44.96 % 
-🌃 Evening                188 commits         ████████░░░░░░░░░░░░░░░░░   32.14 % 
-🌙 Night                  20 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   03.42 % 
+🌞 Morning                114 commits         █████░░░░░░░░░░░░░░░░░░░░   19.35 % 
+🌆 Daytime                267 commits         ███████████░░░░░░░░░░░░░░   45.33 % 
+🌃 Evening                188 commits         ████████░░░░░░░░░░░░░░░░░   31.92 % 
+🌙 Night                  20 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   03.40 % 
 ```
 
 📅 **I'm Most Productive on Thursday** 
 
 ```text
-Monday                   87 commits          ████░░░░░░░░░░░░░░░░░░░░░   14.87 % 
-Tuesday                  91 commits          ████░░░░░░░░░░░░░░░░░░░░░   15.56 % 
-Wednesday                46 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   07.86 % 
-Thursday                 105 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.95 % 
-Friday                   104 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.78 % 
-Saturday                 93 commits          ████░░░░░░░░░░░░░░░░░░░░░   15.90 % 
-Sunday                   59 commits          ███░░░░░░░░░░░░░░░░░░░░░░   10.09 % 
+Monday                   87 commits          ████░░░░░░░░░░░░░░░░░░░░░   14.77 % 
+Tuesday                  91 commits          ████░░░░░░░░░░░░░░░░░░░░░   15.45 % 
+Wednesday                46 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   07.81 % 
+Thursday                 105 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.83 % 
+Friday                   104 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.66 % 
+Saturday                 93 commits          ████░░░░░░░░░░░░░░░░░░░░░   15.79 % 
+Sunday                   63 commits          ███░░░░░░░░░░░░░░░░░░░░░░   10.70 % 
 ```
 
 📊 **I Spent My Time On** 
 
 ```text
 💬 Programming Languages: 
-Java                     571 hrs 16 mins     █████████░░░░░░░░░░░░░░░░   34.50 % 
-Go                       254 hrs 27 mins     ████░░░░░░░░░░░░░░░░░░░░░   15.37 % 
-TypeScript               222 hrs 57 mins     ███░░░░░░░░░░░░░░░░░░░░░░   13.46 % 
-C#                       109 hrs 36 mins     ██░░░░░░░░░░░░░░░░░░░░░░░   06.62 % 
-HTML                     98 hrs 4 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.92 % 
+Java                     644 hrs 33 mins     █████████░░░░░░░░░░░░░░░░   35.95 % 
+Go                       254 hrs 27 mins     ████░░░░░░░░░░░░░░░░░░░░░   14.19 % 
+TypeScript               222 hrs 57 mins     ███░░░░░░░░░░░░░░░░░░░░░░   12.44 % 
+C#                       134 hrs 21 mins     ██░░░░░░░░░░░░░░░░░░░░░░░   07.49 % 
+HTML                     98 hrs 44 mins      █░░░░░░░░░░░░░░░░░░░░░░░░   05.51 % 
 
 🔥 Editors: 
-VS Code                  1,479 hrs 49 mins   ██████████████████████░░░   89.37 % 
-Visual Studio            152 hrs 4 mins      ██░░░░░░░░░░░░░░░░░░░░░░░   09.18 % 
-Claude Code              10 hrs 29 mins      ░░░░░░░░░░░░░░░░░░░░░░░░░   00.63 % 
-Opencode Cli             8 hrs 28 mins       ░░░░░░░░░░░░░░░░░░░░░░░░░   00.51 % 
-Neovim                   2 hrs 39 mins       ░░░░░░░░░░░░░░░░░░░░░░░░░   00.16 % 
+VS Code                  1,542 hrs 53 mins   ██████████████████████░░░   86.06 % 
+Visual Studio            197 hrs 11 mins     ███░░░░░░░░░░░░░░░░░░░░░░   11.00 % 
+Claude Code              20 hrs 37 mins      ░░░░░░░░░░░░░░░░░░░░░░░░░   01.15 % 
+OpenCode                 19 hrs 4 mins       ░░░░░░░░░░░░░░░░░░░░░░░░░   01.06 % 
+Opencode Cli             8 hrs 57 mins       ░░░░░░░░░░░░░░░░░░░░░░░░░   00.50 % 
 ```
 
 **🧑‍💻 I Mostly Code in Go** 
@@ -61,5 +61,5 @@ JavaScript               3 repos             ██░░░░░░░░░�
 Ruby                     1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   03.03 % 
 ```
 
-Last Updated on 25/10/2026 08:58:24 UTC
+Last Updated on 07/12/2026 04:36:34 UTC
 <!--END_SECTION:thansetan-waka-->
