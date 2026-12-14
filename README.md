@@ -1,5 +1,5 @@
 <!--START_SECTION:thansetan-waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C803%20hrs%2043%20mins-blue)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C805%20hrs%2039%20mins-blue)
 
 **🐱 My GitHub Data** 
 
@@ -37,17 +37,17 @@ Sunday                   63 commits          ███░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Java                     650 hrs 34 mins     █████████░░░░░░░░░░░░░░░░   36.07 % 
-Go                       254 hrs 27 mins     ████░░░░░░░░░░░░░░░░░░░░░   14.11 % 
-TypeScript               225 hrs 22 mins     ███░░░░░░░░░░░░░░░░░░░░░░   12.50 % 
-C#                       134 hrs 32 mins     ██░░░░░░░░░░░░░░░░░░░░░░░   07.46 % 
+Java                     651 hrs 33 mins     █████████░░░░░░░░░░░░░░░░   36.08 % 
+Go                       254 hrs 27 mins     ████░░░░░░░░░░░░░░░░░░░░░   14.09 % 
+TypeScript               225 hrs 43 mins     ███░░░░░░░░░░░░░░░░░░░░░░   12.50 % 
+C#                       135 hrs 1 min       ██░░░░░░░░░░░░░░░░░░░░░░░   07.48 % 
 HTML                     98 hrs 44 mins      █░░░░░░░░░░░░░░░░░░░░░░░░   05.47 % 
 
 🔥 Editors: 
-VS Code                  1,551 hrs 8 mins    ██████████████████████░░░   86.00 % 
-Visual Studio            197 hrs 23 mins     ███░░░░░░░░░░░░░░░░░░░░░░   10.94 % 
-OpenCode                 21 hrs 19 mins      ░░░░░░░░░░░░░░░░░░░░░░░░░   01.18 % 
-Claude Code              20 hrs 50 mins      ░░░░░░░░░░░░░░░░░░░░░░░░░   01.16 % 
+VS Code                  1,552 hrs 26 mins   █████████████████████░░░░   85.98 % 
+Visual Studio            197 hrs 59 mins     ███░░░░░░░░░░░░░░░░░░░░░░   10.97 % 
+OpenCode                 21 hrs 21 mins      ░░░░░░░░░░░░░░░░░░░░░░░░░   01.18 % 
+Claude Code              20 hrs 50 mins      ░░░░░░░░░░░░░░░░░░░░░░░░░   01.15 % 
 Opencode Cli             8 hrs 59 mins       ░░░░░░░░░░░░░░░░░░░░░░░░░   00.50 % 
 ```
 
@@ -61,5 +61,5 @@ JavaScript               3 repos             ██░░░░░░░░░�
 Ruby                     1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   03.03 % 
 ```
 
-Last Updated on 13/12/2026 18:51:59 UTC
+Last Updated on 14/12/2026 20:27:43 UTC
 <!--END_SECTION:thansetan-waka-->
