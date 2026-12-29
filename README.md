@@ -1,11 +1,11 @@
 <!--START_SECTION:thansetan-waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C822%20hrs%2011%20mins-blue)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C826%20hrs%209%20mins-blue)
 
 **🐱 My GitHub Data** 
 
 > 📦 158.8 kB Used in GitHub's Storage 
  > 
-> 🏆 1,593 Contributions in the Year 2026
+> 🏆 1,595 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -37,17 +37,17 @@ Sunday                   63 commits          ███░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Java                     660 hrs 58 mins     █████████░░░░░░░░░░░░░░░░   36.32 % 
-Go                       254 hrs 27 mins     ███░░░░░░░░░░░░░░░░░░░░░░   13.98 % 
-TypeScript               225 hrs 50 mins     ███░░░░░░░░░░░░░░░░░░░░░░   12.41 % 
-C#                       136 hrs 30 mins     ██░░░░░░░░░░░░░░░░░░░░░░░   07.50 % 
-HTML                     99 hrs 8 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.45 % 
+Java                     660 hrs 58 mins     █████████░░░░░░░░░░░░░░░░   36.27 % 
+Go                       254 hrs 27 mins     ███░░░░░░░░░░░░░░░░░░░░░░   13.96 % 
+TypeScript               225 hrs 50 mins     ███░░░░░░░░░░░░░░░░░░░░░░   12.39 % 
+C#                       138 hrs 45 mins     ██░░░░░░░░░░░░░░░░░░░░░░░   07.61 % 
+HTML                     99 hrs 8 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.44 % 
 
 🔥 Editors: 
-VS Code                  1,563 hrs 16 mins   █████████████████████░░░░   85.90 % 
-Visual Studio            201 hrs             ███░░░░░░░░░░░░░░░░░░░░░░   11.05 % 
+VS Code                  1,563 hrs 16 mins   █████████████████████░░░░   85.79 % 
+Visual Studio            203 hrs 20 mins     ███░░░░░░░░░░░░░░░░░░░░░░   11.16 % 
 OpenCode                 21 hrs 28 mins      ░░░░░░░░░░░░░░░░░░░░░░░░░   01.18 % 
-Claude Code              20 hrs 50 mins      ░░░░░░░░░░░░░░░░░░░░░░░░░   01.15 % 
+Claude Code              20 hrs 50 mins      ░░░░░░░░░░░░░░░░░░░░░░░░░   01.14 % 
 Opencode Cli             8 hrs 59 mins       ░░░░░░░░░░░░░░░░░░░░░░░░░   00.49 % 
 ```
 
@@ -61,5 +61,5 @@ JavaScript               3 repos             ██░░░░░░░░░�
 Ruby                     1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   03.03 % 
 ```
 
-Last Updated on 28/12/2026 12:50:28 UTC
+Last Updated on 29/12/2026 12:02:24 UTC
 <!--END_SECTION:thansetan-waka-->
